@@ -18,16 +18,26 @@ export function TopHeader() {
         className="shrink-0"
       >
         <Link
-          to="/home"
-          aria-label="Home"
+          to="/explore"
+          aria-label="Stellar"
           className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white border border-[#DDDDDD] shadow-sm hover:border-[#222222] transition-colors"
         >
           <svg
             viewBox="0 0 24 24"
-            className="h-5 w-5 fill-[#FF385C]"
+            className="h-5 w-5"
             aria-hidden="true"
           >
-            <path d="M12.02 2L2 9.2v2.45l3.08-1.9c1.9-1.15 4.2-1.85 6.92-1.85 2.75 0 5.05.7 6.92 1.85L22 11.65V9.2L12.02 2zm0 7.65c-2.6 0-4.95.65-6.92 1.75v9.6h13.84v-9.6c-1.97-1.1-4.32-1.75-6.92-1.75z" />
+            <g fill="none" stroke="#FF385C" strokeWidth="2" strokeLinecap="round">
+              <line x1="12" y1="2.5" x2="12" y2="6.5" />
+              <line x1="12" y1="17.5" x2="12" y2="21.5" />
+              <line x1="2.5" y1="12" x2="6.5" y2="12" />
+              <line x1="17.5" y1="12" x2="21.5" y2="12" />
+              <line x1="5.3" y1="5.3" x2="8.1" y2="8.1" />
+              <line x1="15.9" y1="15.9" x2="18.7" y2="18.7" />
+              <line x1="18.7" y1="5.3" x2="15.9" y2="8.1" />
+              <line x1="8.1" y1="15.9" x2="5.3" y2="18.7" />
+            </g>
+            <circle cx="12" cy="12" r="2.2" fill="#FF385C" />
           </svg>
         </Link>
       </motion.div>
