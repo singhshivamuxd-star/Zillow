@@ -1,14 +1,13 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Bell, MessageSquare, Search } from 'lucide-react';
+import { Bell, Search } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 
 export function TopHeader() {
-  const { notifications, conversations } = useApp();
+  const { notifications } = useApp();
   const navigate = useNavigate();
 
   const unreadNotifs = notifications.filter((n) => !n.read).length;
-  const unreadMsgs = conversations.filter((c) => c.unread).length;
 
   return (
     <header className="shrink-0 z-30 px-4 pt-3 pb-2.5 flex items-center justify-between gap-2.5 bg-white">
@@ -45,20 +44,8 @@ export function TopHeader() {
         </span>
       </button>
 
-      {/* Right: Messages & Notifications */}
+      {/* Right: Notifications */}
       <div className="flex items-center justify-end gap-1.5">
-        <button
-          type="button"
-          onClick={() => navigate('/messages')}
-          aria-label="Messages"
-          className="relative flex h-9 w-9 items-center justify-center rounded-full bg-white border border-[#DDDDDD] text-[#222222] shadow-sm hover:border-[#222222] transition-colors"
-        >
-          <MessageSquare className="h-4 w-4" />
-          {unreadMsgs > 0 && (
-            <span className="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-[#FF385C]" />
-          )}
-        </button>
-
         <button
           type="button"
           onClick={() => navigate('/notifications')}

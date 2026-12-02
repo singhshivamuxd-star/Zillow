@@ -54,7 +54,7 @@ function AppRoutes() {
           className="min-h-full"
         >
           <Routes location={useLocation()}>
-        <Route path="/" element={<SplashScreen />} />
+        <Route path="/" element={<Navigate to="/explore" replace />} />
         <Route path="/splash" element={<SplashScreen />} />
         <Route path="/onboarding" element={<OnboardingScreen />} />
         <Route path="/home" element={<HomeScreen />} />
@@ -76,7 +76,7 @@ function AppRoutes() {
         <Route path="/help" element={<HelpScreen />} />
         <Route path="/guides/buy" element={<BuyGuideScreen />} />
         <Route path="/guides/rent" element={<RentGuideScreen />} />
-        <Route path="*" element={<Navigate to="/home" replace />} />
+        <Route path="*" element={<Navigate to="/explore" replace />} />
           </Routes>
         </motion.div>
       </AnimatePresence>

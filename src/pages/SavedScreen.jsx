@@ -67,9 +67,9 @@ export function SavedScreen() {
             <button
               type="button"
               onClick={() => navigate('/compare')}
-              className="inline-flex items-center gap-1 rounded-xl bg-[#FF385C] px-3 py-1.5 text-[11px] font-semibold text-white hover:bg-[#093C75]"
+              className="inline-flex items-center gap-1 rounded-full bg-[#FF385C] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#E31C5F] transition-colors shrink-0"
             >
-              <Scale className="h-3.5 w-3.5" />
+              <Scale className="h-3 w-3" />
               Compare ({compareIds.length})
             </button>
           )}
