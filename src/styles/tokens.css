@@ -1,0 +1,13 @@
+:root {
+  --color-primary: #ff385c;
+  --color-primary-hover: #e31c5f;
+  --color-primary-light: #fff0f3;
+  --color-navy: #222222;
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f7f7f7;
+  --color-ink: #222222;
+  --color-ink-secondary: #717171;
+  --color-line: #ebebeb;
+  --color-line-strong: #dddddd;
+}
